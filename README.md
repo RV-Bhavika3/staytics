@@ -13,7 +13,7 @@
 
 ## 📌 Project Overview
 
-**Staytics** is a production-grade, end-to-end machine learning web application that helps subscription businesses identify customers who are at risk of churning — before they leave.
+**Staytics** is a deployment-ready, end-to-end machine learning web application that helps subscription businesses identify customers who are at risk of churning — before they leave.
 
 Unlike a basic ML demo, Staytics delivers:
 - A **churn probability score** (0–100%)
@@ -428,29 +428,6 @@ curl http://localhost:8000/health
 
 ---
 
-## 🎬 Demo Video Guidance
-
-When recording your demo video, follow this sequence:
-
-1. **Intro (30 sec)** — Show the project title, describe the problem and your solution in 2 sentences.
-2. **Architecture (45 sec)** — Briefly show the folder structure in VS Code. Mention FastAPI, Streamlit, sklearn.
-3. **Model training (60 sec)** — Run `python model/train_model.py` live. Point out accuracy and ROC-AUC.
-4. **Backend API (90 sec)**
-   - Start uvicorn, open `/docs` in browser
-   - Show the `GET /health` response
-   - POST the high-risk customer payload, walk through the JSON response
-5. **Postman testing (60 sec)** — Run the three test cases, highlight that invalid input returns 422.
-6. **Streamlit frontend (2 min)**
-   - Open the app, fill in a high-risk customer, click Predict
-   - Walk through the result card: probability bar, risk badge, reasons, recommendation
-   - Switch to Bulk Analysis, upload a CSV, show the dashboard metrics and download the report
-7. **Deployment (30 sec)** — Show the live Render URLs for both services.
-8. **Wrap-up (30 sec)** — Summarise key learnings and future improvements.
-
-Total suggested length: **6–8 minutes**
-
----
-
 ## 🔮 Future Improvements
 
 - **SHAP explainability** — Use SHAP values for model-native (not rule-based) reasons
@@ -462,10 +439,17 @@ Total suggested length: **6–8 minutes**
 - **LLM-enhanced recommendations** — Use Claude API to generate dynamic, context-rich retention copy
 
 ---
+## 🌐 Live Demo
+
+Frontend:
+https://staytics-ai.streamlit.app/
+
+Backend API Docs:
+https://staytics-api.onrender.com/docs
 
 ## 👤 Author
 
-**Staytics Team**  
+**Developed by RV Bhavika**  
 Built as a capstone internship project demonstrating end-to-end ML deployment.
 
 > *Predict. Understand. Retain.*
